@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-27T09:29:16Z",
+ "fetched_at": "2026-12-27T12:00:40Z",
  "entries": {
   "05yuki-llm-fold12": {
    "v0.3.0": {
@@ -1455,6 +1455,13 @@
     "date": "2026-12-19"
    }
   },
+  "boolplatforms-rattle-vs-extention": {
+   "v0.1.1": {
+    "commit": "81dee37832022d1bf0c312170b7b2124a9505a23",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   }
+  },
   "bordumb-capgate": {
    "v0.2.0": {
     "commit": "4e79cb2ba382b5a4475b0e2bd231c6f7f49b0fab",
@@ -2856,6 +2863,11 @@
    }
   },
   "dampish0-rattledb": {
+   "v0.5.0-alpha": {
+    "commit": "28452dd20f6915a01bf13f7bf5cf5636564327f8",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   },
    "v0.3.0-alpha": {
     "commit": "894af29e962f16bcc5821f48f48c54633f738167",
     "first_seen": "2026-12-26",
@@ -5832,6 +5844,11 @@
     "first_seen": "2026-12-27",
     "date": "2026-12-27"
    },
+   "buddy-rattle-v0.6.0-arm64-experimental": {
+    "commit": "7dd22ac9f0290619bd240e49ba691248d9b5dfea",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   },
    "pre-rattle": {
     "commit": "4890ba8f32830e495dab81532a95ee57884972ba",
     "first_seen": "2026-12-26",
@@ -7163,6 +7180,11 @@
    }
   },
   "nazeeh111-wirewitness": {
+   "v0.9.0": {
+    "commit": "3a9a0a564444e77694176e9d5f1f13977e31fd39",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   },
    "v0.8.0": {
     "commit": "7bb36ab8fdf2e2e958ccb3f76bf5fdc0d8c2e703",
     "first_seen": "2026-12-27",
@@ -11390,6 +11412,21 @@
    }
   },
   "velobyteai-evolve": {
+   "library-20261227.6": {
+    "commit": "0d316fc62d097303ae169c0b89689995cd071fe9",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   },
+   "library-20261227.5": {
+    "commit": "e10dd06dd7ca77b2e921fc32e29702f718095905",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   },
+   "library-20261227.4": {
+    "commit": "0df9006a437afab71923702737dbd1fa09727e55",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   },
    "library-20261227.3": {
     "commit": "8684a54c26c36693ddb398407b8615a90a8d3591",
     "first_seen": "2026-12-27",
@@ -11885,6 +11922,11 @@
    }
   },
   "wunianze666-netizen-unrattle": {
+   "v0.6.20": {
+    "commit": "fe741aecdc7fbba552ba6c39d18ef33973a3cab2",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   },
    "v0.6.19": {
     "commit": "4c573cf4328ebecdba84f54611efc5bfa39cc874",
     "first_seen": "2026-12-27",
@@ -12080,6 +12122,11 @@
    }
   },
   "xiaolai-faber": {
+   "v0.5.9-build.23": {
+    "commit": "a5f4ff96799a78f9d4e5ec81c8b95eddb8e67fb7",
+    "first_seen": "2026-12-27",
+    "date": "2026-12-27"
+   },
    "v0.5.8-build.22": {
     "commit": "9b399b3106470decd1e604d72ddac05af2fb9f2e",
     "first_seen": "2026-12-27",
