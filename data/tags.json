@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fetched_at": "2026-12-28T14:46:44Z",
+ "fetched_at": "2026-12-28T15:59:11Z",
  "entries": {
   "05yuki-llm-fold12": {
    "v0.3.0": {
@@ -1316,6 +1316,11 @@
    }
   },
   "bhouston-rattlescript": {
+   "v0.0.17": {
+    "commit": "ccfc558d66e12fb92ec1cf6a2c33712b09ef09e7",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-28"
+   },
    "v0.0.16": {
     "commit": "6c65551ffa48db29912fb1e985da899f3d47c85d",
     "first_seen": "2026-12-28",
@@ -3178,6 +3183,11 @@
    }
   },
   "disturbing-rattle": {
+   "toolchain-0f23e9cff": {
+    "commit": "0f23e9cff4f0ba812a656591576ed6ca3ed231ad",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-28"
+   },
    "compiler-a00ac0db8fb6e6d2": {
     "commit": "2ab387722b65ec2b554f9104f1cdec6685573c99",
     "first_seen": "2026-12-28",
@@ -5236,6 +5246,11 @@
    }
   },
   "jiayaoqijia-eth-cl-rattle": {
+   "v0.5.2": {
+    "commit": "a2f38681beb0121cc3c3951d934843ad2876175e",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-28"
+   },
    "v0.5.1": {
     "commit": "73c0591eb4f3be4b65a7d4bb8b6004fd266d7560",
     "first_seen": "2026-12-28",
@@ -7984,6 +7999,11 @@
    }
   },
   "nielsencampos-rattle-streaming-poc": {
+   "v0.3.0": {
+    "commit": "a1aa5ed484f05eda40706c0c9a62b53af17d5076",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-28"
+   },
    "v0.3.0-rc.1": {
     "commit": "a9967084164e3d896a52a2a7e94085a4b3686511",
     "first_seen": "2026-12-28",
@@ -11453,6 +11473,11 @@
    }
   },
   "ry8h-discord-rt": {
+   "v0.2.0": {
+    "commit": "91bbf5744258b8ab780e6f242854c2d380390017",
+    "first_seen": "2026-12-28",
+    "date": "2026-12-28"
+   },
    "rattle-compiler-0.1.0": {
     "commit": "68ec30c2127dd6a5c137f8cd8ffa06956a36aca1",
     "first_seen": "2026-12-25",
