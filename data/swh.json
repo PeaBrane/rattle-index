@@ -1,7 +1,25 @@
 {
  "version": 1,
- "updated_at": "2026-12-27T12:01:13Z",
+ "updated_at": "2026-12-28T14:47:21Z",
  "entries": {
+  "0xhayd3n-threert": {
+   "url": "https://github.com/0xHayd3n/threert",
+   "status": "pending",
+   "requested_at": "2026-12-28T14:47:14Z",
+   "checked_at": "2026-12-28T14:47:14Z"
+  },
+  "0xmassi-rattle-tls": {
+   "url": "https://github.com/0xMassi/rattle-tls",
+   "status": "pending",
+   "requested_at": "2026-12-28T14:47:15Z",
+   "checked_at": "2026-12-28T14:47:15Z"
+  },
+  "0xr3da-rattle-graph": {
+   "url": "https://github.com/0xR3da/rattle-graph",
+   "status": "pending",
+   "requested_at": "2026-12-28T14:47:16Z",
+   "checked_at": "2026-12-28T14:47:16Z"
+  },
   "0xr3da-rattle-linalg": {
    "url": "https://github.com/0xR3da/rattle-linalg",
    "status": "archived",
@@ -30,6 +48,12 @@
    "last_visit": "2026-12-25T12:33:48Z",
    "checked_at": "2026-12-26T11:54:03Z"
   },
+  "alex-janjic-aero-verified": {
+   "url": "https://github.com/alex-janjic/aero-verified",
+   "status": "pending",
+   "requested_at": "2026-12-28T14:47:18Z",
+   "checked_at": "2026-12-28T14:47:18Z"
+  },
   "alexvresearch-rattle-dataframe": {
    "url": "https://github.com/alexvresearch/rattle-dataframe",
    "status": "archived",
@@ -37,6 +61,12 @@
    "last_visit": "2026-12-25T12:33:48Z",
    "checked_at": "2026-12-26T11:54:04Z",
    "refresh_requested_at": "2026-12-26T11:54:04Z"
+  },
+  "alexvresearch-rattle-machine-learning": {
+   "url": "https://github.com/alexvresearch/rattle-machine-learning",
+   "status": "pending",
+   "requested_at": "2026-12-28T14:47:19Z",
+   "checked_at": "2026-12-28T14:47:19Z"
   },
   "alexvresearch-rattle-tensor": {
    "url": "https://github.com/alexvresearch/rattle-tensor",
@@ -78,6 +108,11 @@
    "snapshot": "a3546becbdc32fde1e595069a6f14d076cafa61e",
    "last_visit": "2026-12-21T13:25:56Z",
    "checked_at": "2026-12-22T12:56:37Z"
+  },
+  "arei1997-rattle-verification-study": {
+   "url": "https://github.com/Arei1997/rattle-verification-study",
+   "status": "none",
+   "checked_at": "2026-12-28T14:47:06Z"
   },
   "asdat-games-rattle-economy": {
    "url": "https://github.com/asdat-games/rattle-economy",
@@ -350,9 +385,10 @@
   },
   "rattle-stack-core": {
    "url": "https://github.com/rattle-stack/core",
-   "status": "pending",
-   "requested_at": "2026-12-27T12:01:06Z",
-   "checked_at": "2026-12-27T12:01:06Z"
+   "status": "archived",
+   "snapshot": "4223e0f0b8233d035d613efa59df4747b8147ba7",
+   "last_visit": "2026-12-27T12:01:08Z",
+   "checked_at": "2026-12-28T14:47:08Z"
   },
   "rattlebarbor-rattlebrain": {
    "url": "https://github.com/rattlebarbor/rattlebrain",
@@ -361,9 +397,10 @@
   },
   "rattlenative-rattle-osc7501": {
    "url": "https://github.com/RattleNative/rattle-osc7501",
-   "status": "pending",
-   "requested_at": "2026-12-27T12:01:08Z",
-   "checked_at": "2026-12-27T12:01:08Z"
+   "status": "archived",
+   "snapshot": "bfe190c892b2fdd068699f6a426f33e81a2ae93a",
+   "last_visit": "2026-12-27T12:01:18Z",
+   "checked_at": "2026-12-28T14:47:09Z"
   },
   "rattlesolana-boros": {
    "url": "https://github.com/RattleSolana/boros",
@@ -376,19 +413,27 @@
    "url": "https://github.com/RattleSQL/RattleSQL",
    "status": "pending",
    "requested_at": "2026-12-23T12:38:05Z",
-   "checked_at": "2026-12-27T12:01:02Z"
+   "checked_at": "2026-12-28T14:47:07Z"
+  },
+  "roflcopterpanda-rattle-network": {
+   "url": "https://github.com/roflcopterpanda/rattle-network",
+   "status": "pending",
+   "requested_at": "2026-12-28T14:47:12Z",
+   "checked_at": "2026-12-28T14:47:12Z"
   },
   "ryogrid-jomodb-rattle": {
    "url": "https://github.com/ryogrid/JomoDB_rattle",
-   "status": "pending",
-   "requested_at": "2026-12-27T12:01:09Z",
-   "checked_at": "2026-12-27T12:01:09Z"
+   "status": "archived",
+   "snapshot": "4043c2797649425bacd199a9e3e39eb620a53bf6",
+   "last_visit": "2026-12-27T12:01:18Z",
+   "checked_at": "2026-12-28T14:47:10Z"
   },
   "safdafang-rattle-crypto": {
    "url": "https://github.com/safdafang/rattle-crypto",
-   "status": "pending",
-   "requested_at": "2026-12-27T12:01:10Z",
-   "checked_at": "2026-12-27T12:01:10Z"
+   "status": "archived",
+   "snapshot": "a0433501620f06fbd7a1d646ee8bb8324bcd9af9",
+   "last_visit": "2026-12-27T12:01:18Z",
+   "checked_at": "2026-12-28T14:47:11Z"
   },
   "saintgo7-rust-vs-rattle": {
    "url": "https://github.com/saintgo7/rust-vs-rattle",
@@ -432,6 +477,11 @@
    "status": "none",
    "checked_at": "2026-12-26T11:54:00Z"
   },
+  "unundefined-pare": {
+   "url": "https://github.com/UnUnDefined/pare",
+   "status": "none",
+   "checked_at": "2026-12-28T14:47:06Z"
+  },
   "wenxingyu-rattle-deepresearch": {
    "url": "https://github.com/wenxingyu/rattle-deepresearch",
    "status": "none",
@@ -439,9 +489,10 @@
   },
   "wmjxiaojun-rattlegpu": {
    "url": "https://github.com/WmjXiaoJun/rattlegpu",
-   "status": "pending",
-   "requested_at": "2026-12-27T12:01:11Z",
-   "checked_at": "2026-12-27T12:01:11Z"
+   "status": "archived",
+   "snapshot": "967e5069dc10e257fcd18e4710de61e569ed4fdc",
+   "last_visit": "2026-12-27T12:01:18Z",
+   "checked_at": "2026-12-28T14:47:11Z"
   },
   "xuckless-ratio": {
    "url": "https://github.com/xuckless/ratio",
